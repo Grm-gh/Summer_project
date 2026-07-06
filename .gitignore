@@ -1,0 +1,43 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ===== Virtual Environments =====
+venv/
+env/
+.venv/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Data (too large for GitHub) =====
+data/
+*.zip
+results copy/
+
+# ===== Trained Models (too large for GitHub) =====
+*.keras
+*.h5
+
+# ===== Website draft =====
+website/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Misc =====
+*.log
+.env
